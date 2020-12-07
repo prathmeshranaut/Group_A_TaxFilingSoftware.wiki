@@ -4,7 +4,7 @@ Tax filing software that helps students to file taxes the first time through a s
 
 # Installation
 
-Please refer to [INSTALL.md](https://github.com/prathmeshranaut/Group_A_TaxFilingSoftware/blob/ragu_r1/INSTALL.md) file for installation instructions.
+Please refer to [INSTALL.md](https://github.com/prathmeshranaut/Group_A_TaxFilingSoftware/INSTALL.md) file for installation instructions.
 
 ## Supported Platforms:
 
@@ -21,14 +21,14 @@ Unity - https://github.com/ThrowTheSwitch/Unity
 All external libraries are included in the software package.
 ## Build Project:
 
-Running make will compile tax filing software and tests programs. The test program will test the program functions and display results.
-Navigate to the local repository where the make file is present and do a make.
+Running make will compile tax filing software and tests programs. The test program will run unit test display results.
+Navigate to the local repository where the `Makefile` is present run the following to compile the program.
 
 ```
 make all
 ```
 
-If you just want the tests program. run:
+To run the tests, use the following command.
 
 ```
 make tests
@@ -39,3 +39,7 @@ Executable binaries "tax.exe" and "tests.exe"(in windows) files will be placed i
 bin/tax.exe
 ```
 
+For Mac/Linux
+```
+bin/tax
+```
