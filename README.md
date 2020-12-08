@@ -9,6 +9,10 @@ Tax_Filing_Software is a software that helps students in Ontario, CA to file tax
 - Shreya Dhanani  - Carleton University
 - Tirth Vyas - Carleton University
 
+# Organization
+
+Carleton University, Ottawa, Canada
+
 # Installation
 
 Installation steps are mentioned in [INSTALL.md](INSTALL.md)
