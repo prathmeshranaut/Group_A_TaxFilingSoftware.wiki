@@ -1,4 +1,6 @@
-# Input 
+# Input
+
+Paste this after you run the program with `bin/tax.exe` or `bin/tax`. Make sure you press an enter after you input everything to ensure that the last input is also entered.
 
 ```
 a
