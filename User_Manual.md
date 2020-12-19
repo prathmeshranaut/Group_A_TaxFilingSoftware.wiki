@@ -43,6 +43,7 @@ Using Mac/Linux
 bin/tax
 ```
 
+# Tests
 
 To run the tests from the binary. Run the following command:
 Using cygwin(Windows)
