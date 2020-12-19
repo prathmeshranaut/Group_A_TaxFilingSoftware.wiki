@@ -1,9 +1,10 @@
 # Input 
 
 ```
-First
-Last
-firstlast@email.com
+a
+John
+Doe
+johndoe@email.com
 999999999
 1990-09-09
 1
@@ -91,8 +92,8 @@ y
 
                 #######################################################################################
 
-                         First Name = First
-                         Last Name = Last
+                         First Name = John
+                         Last Name = Doe
                          Date of Birth = 1990-09-09
                          SIN Number = 999999999
                          Employment Income = 10000.000000
