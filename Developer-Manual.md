@@ -8,13 +8,13 @@ Software testing needs to have sample test inputs in the test/data folder in the
 
 # Assumption
 
-● User should be able to enter his/her basic details like First name, Middle name(s), Last name, Social Insurance Number, Sex, Date of birth.
+● User should be able to enter his/her basic details like First name, Last name, Social Insurance Number, Date of birth.
 
 ● Users should be able to provide basic income details like Marital status, Change of Marital Status, Where do you live in Canada, RRSP/PRPP, Employment Income: T4, Employer's name.
 
 ● Users should be able to provide T2202 Tuition and Enrolment details like Name of Institution, School type, Student number, Course, Session, Amount.
 
-● Users should be able to opt-in for benefits like OTB Benefits, GST/HST credits, Child Care benefits.
+● Users should be able to opt-in for benefits like OTB Benefits, GST/HST credits.
 
 ● The software should calculate the taxes based on the details provided by the user with the maximum benefits and returns.
 
