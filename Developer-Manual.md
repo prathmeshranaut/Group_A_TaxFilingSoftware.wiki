@@ -24,8 +24,7 @@ Software testing needs to have sample test inputs in the test/data folder in the
 
 
 # Program Flow
-![](https://github.com/prathmeshranaut/Group_A_TaxFilingSoftware/blob/main/doc/Tax_filing_software-Page-final.jpg)
-
+![](https://raw.githubusercontent.com/prathmeshranaut/Group_A_TaxFilingSoftware/main/doc/Tax_filing_software-Page-final.jpg)
 The main.c will call all functions and get the necessary input from the user. It will calculate the tax and display the summary of tax returned at the end of the program. 
 
 # Documentation
